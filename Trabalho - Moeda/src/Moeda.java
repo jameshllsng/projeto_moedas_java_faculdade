@@ -2,14 +2,11 @@ public abstract class Moeda {
 
     double valor;
 
-    public void info(){
-
+    Moeda(Double valor){
+        this.valor = valor;
     }
-
-    public void converter(){
-
-    }
-
+    abstract void info();
+    abstract void converter();
 
 }
 

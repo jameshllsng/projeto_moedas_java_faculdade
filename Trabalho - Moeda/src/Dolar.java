@@ -1,11 +1,16 @@
 public class Dolar extends Moeda{
 
-    //Aqui o próprio IntelliJ ofereceu para usar super pois ja existia o metodo info() antes
-    public void info() {
-        super.info();
+    Dolar(Double valor) {
+        super(valor);
     }
-    //Aqui o próprio IntelliJ ofereceu para usar super pois ja existia o metodo converter() antes
-    public void converter() {
-        super.converter();
+
+    @Override
+    void info() {
+        System.out.println("Dólar: "+ valor);
+    }
+
+    @Override
+    void converter() {
+
     }
 }

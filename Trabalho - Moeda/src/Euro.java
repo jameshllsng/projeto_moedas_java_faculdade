@@ -1,12 +1,17 @@
 public class Euro extends Moeda{
 
-    //Aqui o próprio IntelliJ ofereceu para usar super pois ja existia o metodo info() antes
-    public void info() {
-        super.info();
-    }
-    //Aqui o próprio IntelliJ ofereceu para usar super pois ja existia o metodo converter() antes
-    public void converter() {
-        super.converter();
+
+    Euro(Double valor) {
+        super(valor);
     }
 
+    @Override
+    void info() {
+        System.out.println("Euro: "+ valor);
+    }
+
+    @Override
+    void converter() {
+
+    }
 }

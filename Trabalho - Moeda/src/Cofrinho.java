@@ -6,7 +6,7 @@ public class Cofrinho {
     Scanner scanner = new Scanner(System.in);
 
     //0 = Real, 1 = Dolar, 2 = Euro
-    private static ArrayList<Double> listaMoedas = new ArrayList<Double>();
+    private static ArrayList<Moeda> listaMoedas = new ArrayList<Moeda>();
 
 
 //    Função listar
@@ -49,7 +49,7 @@ public class Cofrinho {
     }
 
     //Getter e Setter ofericido para ser criado automaticamente pelo proprio IntelliJ
-    public ArrayList<Double> getListaMoedas() {
+    public void getListaMoedas() {
         System.out.println("\n=== LISTA DE ITENS ===");
         if (listaMoedas.isEmpty()) {
             System.out.println("Nenhum item cadastrado.");
@@ -59,9 +59,8 @@ public class Cofrinho {
             }
         }
         System.out.println("=====================");
-        return listaMoedas;
     }
-    public void setListaMoedas(ArrayList<Double> listaMoedas) {
+    public void setListaMoedas(ArrayList<Moeda> listaMoedas) {
         Cofrinho.listaMoedas = listaMoedas;
     }
 }

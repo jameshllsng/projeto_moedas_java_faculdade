@@ -21,7 +21,7 @@ void main() {
             cofre1.remover();
         }
         else if (escolha == 3){
-            ArrayList<Double> listaMoedas = cofre1.getListaMoedas();
+            cofre1.getListaMoedas();
         }
         else if (escolha == 4){
             cofre1.totalConvertido();
