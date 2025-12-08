@@ -10,7 +10,8 @@ public class Dolar extends Moeda{
     }
 
     @Override
-    void converter() {
-
+    double converter() {
+        double taxaDoDolar = 5.42;
+        return valor * taxaDoDolar;
     }
 }

@@ -5,8 +5,9 @@ public abstract class Moeda {
     Moeda(Double valor){
         this.valor = valor;
     }
+
     abstract void info();
-    abstract void converter();
+    abstract double converter();
 
 }
 

@@ -1,6 +1,5 @@
 public class Euro extends Moeda{
 
-
     Euro(Double valor) {
         super(valor);
     }
@@ -11,7 +10,8 @@ public class Euro extends Moeda{
     }
 
     @Override
-    void converter() {
-
+    double converter() {
+        double taxaDoEuro = 6.31;
+        return valor * taxaDoEuro;
     }
 }

@@ -1,6 +1,5 @@
 public class Real extends Moeda{
 
-
     Real(Double valor) {
         super(valor);
     }
@@ -11,7 +10,7 @@ public class Real extends Moeda{
     }
 
     @Override
-    void converter() {
-
+    double converter() {
+        return valor;
     }
 }
